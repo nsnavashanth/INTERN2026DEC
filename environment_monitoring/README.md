@@ -46,7 +46,12 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 streamlit run app.py
 ```
 
-Open the local URL shown by Streamlit, normally `http://localhost:8501`.
+Open `http://localhost:8502` when the app is started with the configured port.
+
+## Dashboard links
+
+Verified dashboard links are stored in [links/](links/), including Windows
+`.url` shortcuts for the local, local-network, and external addresses.
 
 ## Machine learning
 
